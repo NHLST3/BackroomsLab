@@ -1,0 +1,12 @@
+seed 20261220
+framebuffer 1280 x 720
+format 24-bit BMP (OpenGL rows are bottom-up, BMP is bottom-up too)
+
+01_start_corridor | pos (0, 2.66, 8) | yaw -90 | pitch -2 | t 1.7 | Start cell: longest corridor, stable fluorescent light and HUD.
+02_ramp_down | pos (12, 2.14, 7.18) | yaw -90 | pitch -12 | t 2.3 | Slope: looking down from the higher plateau at a ramp connector.
+03_ramp_up | pos (0, 2.14, 0.82) | yaw 90 | pitch 12 | t 2.9 | Slope: looking up from the lower floor towards the raised plateau.
+04_junction_branch | pos (16, 2.14, 0) | yaw 135 | pitch -3 | t 3.3 | Junction: a branching intersection, looking along the branch towards a stable light.
+05_dark_corridor | pos (0, 1.62, 24) | yaw 0 | pitch 0 | t 5.1 | Dark corridor: farthest cell from a working light, looking towards a faint source in the fog.
+06_fluorescent_light | pos (0, 2.66, 4) | yaw 90 | pitch 14.976 | t 3.7 | Fluorescent fixture: visible panel and its matching point light source.
+07_red_exit_door | pos (16, 1.62, 12) | yaw 90 | pitch 0 | t 6 | Dead end: red EXIT door and its dim red sign light.
+08_long_corridor | pos (4, 2.14, 0) | yaw 0 | pitch -1.5 | t 4.4 | Long corridor: wall/carpet procedural textures and linear fog perspective.
